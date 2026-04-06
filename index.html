@@ -1,0 +1,61 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Seatwork 2 </title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.3.1/core.js"></script>
+</head>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background-color: lightblue;
+        padding: 40px;
+        text-align: center;
+    }
+
+    h1 {
+        color: black;
+    }
+
+    input {
+        margin: 5px;
+        padding: 8px;
+    }
+
+    button {
+        padding: 10px;
+        background-color: navy;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    #output {
+        margin-top: 20px;
+        font-size: 18px;
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+    }
+</style>
+
+<body>
+    <h1>Meet your Classmates</h1>
+
+    <input type="text" id="name" placeholder="Enter Name"><br>
+    <input type="text" id="section" placeholder="Enter Section"><br>
+    <input type="text" id="subject" placeholder="Favorite Subject"><br><br>
+
+    <button py-click="add_classmate">Add Classmate</button>
+    <br><br>
+    <button py-click="show_list">See Classmates</button>
+
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
